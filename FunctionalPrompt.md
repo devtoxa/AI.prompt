@@ -29,3 +29,11 @@
 
 다만 바깥쪽에서 영상 파일 형식을 지정하는 이름과 안쪽에서 부품들을 하나로 묶는 이름의 역할이 겹치지 않게 구분해 두는 것이 좋습니다. 이름만 명확하게 나누어 두면 코드를 읽거나 고칠 때 헷갈리지 않고 훨씬 자연스럽게 이어집니다.
 </div>
+
+<div>
+From a developer's perspective, this structure is very similar to putting ingredients into a vending machine or an assembly robot and pressing a button. The topic box that sets the instrument, the content box that selects what to include, and the screen box that defines visual style and duration are each prepared as independent parts, allowing them to be passed along cleanly without getting tangled.
+
+If you assemble these parts step by step at the start of execution into a single plan and separate out only the final step of baking it into a video file on the outside, maintenance becomes much easier. Built this way, even if you change the art style or length halfway through, you don't have to rewrite the entire structure—you just swap out that single part, saving a lot of development effort.
+
+However, it is best to keep the outer name that specifies the video file format distinct from the inner name that groups the parts together so their roles don't overlap. Clearly separating the names prevents confusion when reading or modifying the code and makes everything flow much more naturally.
+</div>
