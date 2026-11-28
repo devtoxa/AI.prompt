@@ -6,7 +6,7 @@
     @piano
 }
 @content {
-    @major @code @description
+    @major @chord  @description
 }
 @render {
     @2d,
