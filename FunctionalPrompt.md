@@ -2,7 +2,7 @@
 @topic {
     @piano
 }
-@content{
+@content {
     @major @code @description
 }
 @render {
@@ -10,11 +10,10 @@
     @cartoon,
     @5s
 }
-@by{
+@by {
     @mp4
 }
 
 @main {
     @by ( @topic, @content, @render)
 }
-```
